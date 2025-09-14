@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sundali Editing</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif;}
+    body {background:#f9f9f9; color:#333;}
+
+    header {background:#111; color:#fff; position:sticky; top:0; z-index:1000;}
+    nav {display:flex; justify-content:space-between; align-items:center; padding:15px 50px;}
+    nav h1 {font-size:24px; color:green;}
+    nav ul {list-style:none; display:flex; gap:25px;}
+    nav ul li a {color:#fff; text-decoration:none; font-weight:bold; transition:0.3s;}
+    nav ul li a:hover {color:#ff5c5c;}
+
+    .hero {height:90vh; display:flex; justify-content:center; align-items:center; text-align:center; background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://picsum.photos/1600/900?blur=2'); background-size:cover; background-position:center; color:#fff;}
+    .hero h2 {font-size:48px; margin-bottom:20px;}
+    .hero p {font-size:20px; margin-bottom:30px;}
+    .hero button {padding:12px 30px; background:#ff5c5c; border:none; color:#fff; font-size:16px; border-radius:5px; cursor:pointer; transition:0.3s;}
+    .hero button:hover {background:#e64444;}
+
+    section {padding:80px 50px;}
+    section h2 {text-align:center; font-size:32px; margin-bottom:50px; color:red;}
+
+    .about {display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:center;}
+    .about img {width:100%; border-radius:10px;}
+    .about p {font-size:18px; line-height:1.6;}
+
+    .services {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:30px;}
+    .service {background:#fff; padding:30px; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.1); transition:0.3s; text-align:center;}
+    .service:hover {transform:translateY(-5px);}
+    .service h3 {margin-bottom:15px; color:#ff5c5c;}
+
+    .portfolio {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:20px;}
+    .portfolio img {width:100%; border-radius:10px; transition:0.3s;}
+    .portfolio img:hover {transform:scale(1.05);}
+
+    .contact {display:flex; justify-content:center;}
+    form {background:#fff; padding:40px; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.1); width:100%; max-width:500px;}
+    form input, form textarea {width:100%; padding:12px; margin:10px 0; border:1px solid #ccc; border-radius:5px;}
+    form button {width:100%; padding:12px; border:none; background:#ff5c5c; color:#fff; font-size:16px; border-radius:5px; cursor:pointer;}
+    form button:hover {background:#e64444;}
+
+    footer {background:#111; color:#ccc; text-align:center; padding:20px;}
+    footer a {color:#ff5c5c; margin:0 10px; text-decoration:none;}
+    footer a:hover {text-decoration:underline;}
+
+    @media(max-width:768px){
+      .about {grid-template-columns:1fr;}
+      nav {flex-direction:column; gap:10px;}
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1>Sundali Editing</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div>
+      <h2>Welcome to Sundali Editing</h2>
+      <p>Your one-stop solution for professional photo & video editing</p>
+      <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get Started</button>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="about">
+      <img src="download (1).jfif" alt="About Image">
+      <p>At Sundali Editing, we specialize in transforming your raw visuals into stunning masterpieces. With years of experience in photo editing, video production, and creative design, our mission is to make your memories and projects look flawless. Our dedicated team ensures high-quality results with quick turnaround times.</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Photo Editing</h3>
+        <p>High-quality retouching, background removal, and creative enhancements to make your photos shine.</p>
+      </div>
+      <div class="service">
+        <h3>Video Editing</h3>
+        <p>Professional video editing with effects, transitions, and sound to create engaging content.</p>
+      </div>
+      <div class="service">
+        <h3>Graphic Design</h3>
+        <p>Custom posters, thumbnails, banners, and branding materials tailored to your needs.</p>
+      </div>
+      <div class="service">
+        <h3>Color Grading</h3>
+        <p>Enhance your visuals with cinematic color grading that sets the perfect mood and tone.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <h2>Our Portfolio</h2>
+    <div class="portfolio">
+      <a href="https://youtu.be/N7JrIv7CbKU?si=se_o1hl3GE2UApLj" target="_blank">
+        <img src="https://img.youtube.com/vi/N7JrIv7CbKU/hqdefault.jpg" alt="YouTube Video 1">
+      </a>
+      <a href="https://youtu.be/_MWq2iGoFS4?si=-V3DLphfz3rC-fOr" target="_blank">
+        <img src="https://img.youtube.com/vi/_MWq2iGoFS4/hqdefault.jpg" alt="YouTube Video 2">
+      </a>
+      <a href="https://youtu.be/0ZRHn5rDxf8?si=AvaWa87vvCrem8er" target="_blank">
+        <img src="https://img.youtube.com/vi/0ZRHn5rDxf8/hqdefault.jpg" alt="YouTube Video 3">
+      </a>
+      <a href="https://youtu.be/ERAslUvSKHw?si=89t0lZQU8d-DEZNm" target="_blank">
+        <img src="https://img.youtube.com/vi/ERAslUvSKHw/hqdefault.jpg" alt="YouTube Video 4">
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      const name = this.name.value;
+      const email = this.email.value;
+      const message = this.message.value;
+      window.location.href = `mailto:mayanksundali@gmail.com?subject=Contact from ${encodeURIComponent(name)}&body=Name: ${encodeURIComponent(name)}%0AEmail: ${encodeURIComponent(email)}%0AMessage: ${encodeURIComponent(message)}`;
+      this.reset();
+    });
+  </script>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Sundali Editing. All rights reserved.</p>
+    <p>
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">YouTube</a>
+    </p>
+  </footer>
+
+  <script>
+    // Basic form submit handler
+    document.querySelector("form").addEventListener("submit", function(e){
+      e.preventDefault();
+      alert("Thank you for contacting Sundali Editing! We'll get back to you soon.");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
